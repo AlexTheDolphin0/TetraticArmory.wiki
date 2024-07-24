@@ -25,4 +25,4 @@ Wiki still WIP
 
 ***
 
-Join the Discord [https://discord.gg/2Hr32RKDua](https://discord.gg/2Hr32RKDua)
+Join the Discord: [https://discord.gg/2Hr32RKDua](https://discord.gg/2Hr32RKDua)
