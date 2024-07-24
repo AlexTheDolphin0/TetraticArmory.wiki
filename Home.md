@@ -22,3 +22,7 @@ Tetratic Armory is an implementation of armor into Tetra's modular item system. 
 * GeckoLib Compatability
 
 Wiki still WIP
+
+***
+
+Join the Discord [https://discord.gg/2Hr32RKDua](https://discord.gg/2Hr32RKDua)
