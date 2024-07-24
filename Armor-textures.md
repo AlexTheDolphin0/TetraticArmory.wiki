@@ -1,0 +1,14 @@
+The built-in armor texturing implemented differs from vanilla armor textures.
+
+Firstly, the resource location. While both are inside of the `model` folder of the `textures` section, armor modules will be under that folder in the same path as the module's item texture. For example, say we have a chestplate breastplate module with the name `"basic"` made of a material that would fall under the `"scale"` texture. The path of the item model would be `assets/[pack name]/textures/item/module/helmet/breastplate/basic/scale.png`. Our path for the texture that will render on the player would be `assets/[pack name]/textures/model/item/module/helmet/breastplate/basic/scale.png`. Another way to describe this is to take the path of the item model, and append `model/` in front of it. 
+
+Secondly, the actual texture mapping. Vanilla armor texturemaps use the basic humanoid texture, which is used for zombies, husks, etc. Unfortunately, this system does not allow for separate leg textures, so I replaced it with 4px wide player skin texture maps. I chose this format because it is already familiar to people, and is easy to get tools for. The outer layer of this is the same as vanilla armor.
+
+Thirdly, the texture map contains enough space for two layers, so I have used the inner layer as another layer of armor intended for lining, such as having a chainmail lining with regular iron on the tougher parts. These textures are contained inside the 4px wide player skin texture map as the inner layer alongside the regular armor layer in the same file. Note that this layer does actually render smaller in game.
+
+Lastly, the game will try to render the entire texture file for a given piece of armor. This means that if you have a helmet module that has textures where the legs go in the file, those textures WILL show up on the player. This opens up interesting possibilities, while also preventing me from having to write more funky code (but mainly the first reason).
+
+And here's a similarity to vanilla that I think should be noted:
+The built-in armor model renders the entire leggings model slightly smaller than the other armor pieces
+
+GeckoLib model support is planned for the future, but other stuff needs to be done first.
