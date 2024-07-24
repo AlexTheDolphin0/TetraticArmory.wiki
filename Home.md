@@ -15,8 +15,9 @@ Tetratic Armory is an implementation of armor into Tetra's modular item system. 
 * Durability implementation
 * Base datapack
 * On-hit events
-* Dyed Armors
-* Armor Trims
+* Dyed armors
+* Armor trims
+* Enchanment glint on armor models
 
 ## Planned Features:
 * GeckoLib Compatability
