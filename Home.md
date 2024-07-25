@@ -12,7 +12,6 @@ Tetratic Armory is an implementation of armor into Tetra's modular item system. 
 * Slightly more advanced armor texturemap
 
 ## To-Do:
-* Durability implementation
 * Base datapack
 * On-hit events
 * Dyed armors
