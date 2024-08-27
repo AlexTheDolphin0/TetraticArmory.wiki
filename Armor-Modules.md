@@ -21,13 +21,13 @@ Registry: `"item"`
 Name: `"tetra:modular_leggings"`
 Synergy Data: `"leggings/"`
 Required Modules: `"leggings/tasset"`
-Major Modules: `"leggings/lef_left"`, `"leggings/leg_right"`
+Major Modules: `"leggings/leg_left"`, `"leggings/leg_right"`
 Minor Modules: `"leggings/knee_left"`. `"leggings/knee_right"`, `"leggings/tasset"`
 
 # Boots
 Registry: `"item"`
 Name: `"tetra:modular_boots"`
 Synergy Data: `"boots/"`
-Required Modules: `"boots/boot_left"`, `"boots/boot_right"`
-Major Modules: `"boots/boot_left"`, `"boots/boot_right"`
+Required Modules: `"boots/foot_left"`, `"boots/foot_right"`
+Major Modules: `"boots/foot_left"`, `"boots/foot_right"`
 Minor Modules: `"boots/sole_left"`, `"boots/sole_right"`
